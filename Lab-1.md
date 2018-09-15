@@ -86,6 +86,7 @@
 
 
 ## **CLASS DIAGRAM FOR SCHOOL LIBRARY**
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lib%20school.JPG)
 
 
