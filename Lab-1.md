@@ -17,7 +17,7 @@ G
 * We get the app id for fb login to activate.
 * We created  api key for speech to text recognization and which takes the speech from the user and convert it to thetext.
 * 
-## **INPUTS **
+## **INPUTS**
 * User gives username and password as the inputs.
 * In the second page user gives speech as input, which convert it to text.
 ## **CODE SNIPPETS**
