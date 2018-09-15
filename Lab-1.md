@@ -26,28 +26,54 @@
 
 ## **CODE SNIPPETS**
 
+* This is the registration page where we have a condition that every text input field should be greater than zero
+* We also wrote another logic that is confirmation password should be equal to the given password then only the user can 
+  log in.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc1.JPG)
 
+
+* The username and password are stored in the local storage we put the set in the registration page and here we write it 
+  as get in order to get those values.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc2.JPG)
 
+
+
+* This is the function for Gmail sign in.
+* Here, if the user enters correct email id and password then the user is redirected to home page.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc3.JPG)
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc4.JPG)
-
+* This is the function for FB, where we get the app id from the facebook developers page.
+* We also need to turn on the settings in order to make it available to log in from any device.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc5.JPG)
+
+
+* This is a speech to text application. When the user prompts a speech it records that and shows it as a text.
+* Here, we used two buttons one for start recording and another to pause the record.
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc4.JPG)
 
 ## **OUTPUTS**
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab1.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab2.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab3.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab4.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab5.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab6.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab7.JPG)
+
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab8.JPG)
+
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab%209.JPG)
 
+
 ## **JS LINT**
+* This code doesnot contain any errors.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/js%20lint.JPG)
 
 
