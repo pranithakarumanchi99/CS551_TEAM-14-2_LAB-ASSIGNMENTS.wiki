@@ -93,6 +93,7 @@
 ## **CONTRIBUTIONS:**
 
 Pranitha Saroj Karumanchi: Login and register pages, Homepage(Mashup), Quality Check, GitHub  Account, Created the wiki.
+
 Gulnoza Khakimova: About and Contact pages, Homepage(Mashup), User Interface, ZenHub Tool Account, Creatly tool.
 
 
