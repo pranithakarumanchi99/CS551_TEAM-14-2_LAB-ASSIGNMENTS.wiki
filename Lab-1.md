@@ -90,3 +90,11 @@
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lib%20school.JPG)
 
 
+## **CONTRIBUTIONS:**
+
+Pranitha Saroj Karumanchi: Login and register pages, Homepage(Mashup), Quality Check, GitHub  Account, Created the wiki.
+Gulnoza Khakimova: About and Contact pages, Homepage(Mashup), User Interface, ZenHub Tool Account, Creatly tool.
+
+
+
+
