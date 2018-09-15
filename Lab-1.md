@@ -80,7 +80,12 @@
 
 ## **JS LINT**
 
-* This code doesnot contain any errors.
+* This code doesn't contain any errors.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/js%20lint.JPG)
+
+
+
+## **CLASS DIAGRAM FOR SCHOOL LIBRARY**
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lib%20school.JPG)
 
 
