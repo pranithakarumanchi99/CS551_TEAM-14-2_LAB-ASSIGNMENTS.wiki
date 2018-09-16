@@ -99,6 +99,15 @@ Pranitha Saroj Karumanchi: Login and register pages, Homepage(Mashup), Quality C
 
 Gulnoza Khakimova: About and Contact pages, Homepage(Mashup), User Interface, ZenHub Tool Account, Creatly tool.
 
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/chart.JPG)
+
+## **References**
+
+https://imgbb.com/
+
+https://clarifai.com/
+
+
 
 
 
