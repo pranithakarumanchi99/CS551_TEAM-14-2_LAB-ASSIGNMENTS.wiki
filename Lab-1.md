@@ -60,6 +60,15 @@
 * Here, we used two buttons one for start recording and another to pause the record.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc4.JPG)
 
+
+## **PICTURE PREDICTION**
+* Here we imgbb.com to get the url of the image, which will give you image url to the input field and it will give you 
+  result.
+* We used Clarifai key to get the picture prediction.
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/labc6.JPG)
+
+
+
 ## **OUTPUTS**
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab1.JPG)
 
