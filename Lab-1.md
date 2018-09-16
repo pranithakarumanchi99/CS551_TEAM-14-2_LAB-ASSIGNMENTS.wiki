@@ -14,18 +14,20 @@
 ## **OBJECTIVE**
 * The main objective of this application is that user login into the page using login details either by registering or by 
   social media sites like FB, Gmail.
-* Here we have two applications, One is a speech to text and other is
+* Here we have two applications, One is a speech to text and other is picture prediction
 * Finally, we have about page and contact page which gives the details of our project.
 
 ## **FEATURES**
 * We use local storage to save the user login and password values.
 * We get the app id for FB login to activate.
 * We created api key for speech to text recognization and which takes the speech from the user and convert it to the text.
-* 
+* We created Clarifai api key for the picture prediction, Where we give the url of some picture and the result is to get 
+  the picture and accuracy of that.
 ## **INPUTS**
 
 * User gives username and password as the inputs.
 * In the second-page user gives the speech as input, which converts it to text.
+* User enters the url of some random picture, it is predicted using api.
 
 ## **CODE SNIPPETS**
 
