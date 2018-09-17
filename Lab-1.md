@@ -113,8 +113,7 @@
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown3%20-%20Copy.JPG)
 
 * These are the issues we created for this application development.
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown2.JPG)
-
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab10.JPG)
 
 ## **CLASS DIAGRAM FOR SCHOOL LIBRARY**
 
