@@ -89,7 +89,9 @@
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/h1.JPG?raw=true)  
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/h3.JPG?raw=true)  
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab%209.JPG)
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/lab%209.JPG)  
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown.JPG?raw=true)  
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown2.JPG?raw=true)  
 
 
 ## **JS LINT**
