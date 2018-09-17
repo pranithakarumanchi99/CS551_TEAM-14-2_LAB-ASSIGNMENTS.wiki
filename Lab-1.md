@@ -101,8 +101,16 @@
 
 ## **ZENHUB**
 
-* This isthe burndown chart for our entire application.
+* This is the burndown chart for our application.
+
+* For the first increment
  ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown.JPG)
+
+* For the second increment
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown2.JPG)
+
+* For the third increment
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown3%20-%20Copy.JPG)
 
 * These are the issues we created for this application development.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/documentation/burndown2.JPG)
