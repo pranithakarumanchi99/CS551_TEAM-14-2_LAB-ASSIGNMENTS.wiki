@@ -1,4 +1,4 @@
-# Lab 2  
+# Lab 3
 ## Team 14 - 2  
 ### Gulnoza Khakimova (ID: 28) and Pranitha Saroj Karumanchi (ID: 24)   
 [youtube video](https://www.youtube.com/watch?v=UUeTTSmSf_g&feature=youtu.be)
