@@ -15,7 +15,7 @@ The objective of this task is to integrate with the mongo database and also depl
 * Application has a search option where we can search for any car which displays the details of the car like stolen or crashed.
 * In this application we have a delete option so we can delete the database.
 
-## **Styling/UI **
+## **Styling/UI**
 The UI has a major role in the application. UI gives better screening and it also helps in navigation through the application. We used text fields and buttons. We also make the best background which makes the end user feel good.
 
 ## **Database**
