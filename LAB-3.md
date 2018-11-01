@@ -1,8 +1,9 @@
 # Lab 3
 ## Team 14 - 2  
-### Gulnoza Khakimova (ID: 28) and Pranitha Saroj Karumanchi (ID: 24)   
+### Gulnoza Khakimova (ID: 28) and Pranitha Saroj Karumanchi (ID: 24)  
+ 
 [youtube video](https://www.youtube.com/watch?v=UUeTTSmSf_g&feature=youtu.be)
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/lab31.JPG)
+
 [source code](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/tree/master/Lab%203/Source%20Code)
 
 ## **OBJECTIVE**
