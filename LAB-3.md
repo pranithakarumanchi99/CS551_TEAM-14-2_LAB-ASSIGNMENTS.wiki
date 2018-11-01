@@ -23,7 +23,7 @@ We used MongoDB to store the data we entered in the home page. We also search th
 
 ## **SOURCE CODE**
 
-In the server code, we have three endpoints, The first one is adding data to MongoDB
+In the server code, we have three endpoints, The first one is adding data to MongoDB, we can also see the database in the Mlab also.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/lab31.JPG)
 
 Here is the second endpoint, where we search for data in MongoDB and the searched data is displayed on the home page.
@@ -36,7 +36,7 @@ We deploy to Heroku cloud and this is the last endpoint.
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/lab33.JPG)
 
 
-Here is our package JSON  file which has our dependencies and one of them is a Mongo database 
+Here is our package JSON  file which has our dependencies and one of them is a Mongo database.
 
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/lab34.JPG)
  
